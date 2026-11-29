@@ -15,6 +15,7 @@ const usgs = L.tileLayer.wms(
 );
 const basemaps = { OpenStreetMap: osm, "USGS Topo": usgs };
 L.control.layers(basemaps, null, { position: "topleft" }).addTo(map);
+L.marker([33.4190232, -111.9345787]).addTo(map).bindPopup("Arizona State University").openPopup();
 
 L.control.scale({ imperial: true, metric: false }).addTo(map);
 
