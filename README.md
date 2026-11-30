@@ -10,17 +10,16 @@ School of Geographical Sciences and Urban Planning
 
 ## Project Team
 
-| Team Member | Course | Role |
-| --- | --- | --- |
-| Nikita Soni | GIS 598 | Frontend UI Designer, Data Collector, Meeting Organizer |
-| Farhan Abbas | GIS 598 | Frontend Developer |
-| Arjav Rawal | GIS 494 | Backend Developer, Data Processor |
-| Nathan Dejonge | GIS 494 | Backend Developer |
+| Team Member    | Course  | Role                                                    |
+| -------------- | ------- | ------------------------------------------------------- |
+| Nikita Soni    | GIS 598 | Frontend UI Designer, Data Collector, Meeting Organizer |
+| Farhan Abbas   | GIS 598 | Frontend Developer                                      |
+| Arjav Rawal    | GIS 494 | Backend Developer, Data Processor                       |
+| Nathan Dejonge | GIS 494 | Backend Developer                                       |
 
 ## GitHub Repository
 
-[HomeScope Tempe GitHub Repository](https://github.com/farhan184110/webgis-final-project)                               |
-
+[HomeScope Tempe GitHub Repository](https://github.com/farhan184110/webgis-final-project) |
 
 ## About the Project
 
@@ -85,24 +84,6 @@ code .
 3. Right-click and select **Open with Live Server**.
 4. The dashboard will open in your browser.
 
-### Using Python
-
-Alternatively, if Python is installed, run the following command from the project folder:
-
-```bash
-python -m http.server 8000
-```
-
-Open the following address in your browser:
-
-http://localhost:8000/
-
-The dashboard needs a local HTTP server because JavaScript uses `fetch()` to load GeoJSON files.
-
-An internet connection is required to load the external mapping libraries and basemaps.
-
-No additional Python packages, npm installation, or database connection are required to run the existing dashboard.
-
 ## Where Things Are
 
 - `index.html` – The main dashboard page. Contains the navigation header, filter panel, map panel, and details panel.
@@ -130,35 +111,35 @@ Refer to the repository for the latest available versions of these files.
 
 ## Data Sources
 
-| Dataset | Source |
-| --- | --- |
-| Census block group boundaries | U.S. Census Bureau TIGER/Line |
+| Dataset                               | Source                                               |
+| ------------------------------------- | ---------------------------------------------------- |
+| Census block group boundaries         | U.S. Census Bureau TIGER/Line                        |
 | Housing, income, and demographic data | American Community Survey (ACS), five-year estimates |
-| Bus stops and light rail stations | Valley Metro |
-| Schools | Arizona Department of Education / AZGeo |
-| Grocery stores | Maricopa Association of Governments (MAG) |
-| Healthcare facilities | Arizona Department of Health Services / AZGeo |
-| Parks | City of Tempe Open Data Portal |
-| Street basemap | OpenStreetMap |
-| Topographic basemap | USGS The National Map |
+| Bus stops and light rail stations     | Valley Metro                                         |
+| Schools                               | Arizona Department of Education / AZGeo              |
+| Grocery stores                        | Maricopa Association of Governments (MAG)            |
+| Healthcare facilities                 | Arizona Department of Health Services / AZGeo        |
+| Parks                                 | City of Tempe Open Data Portal                       |
+| Street basemap                        | OpenStreetMap                                        |
+| Topographic basemap                   | USGS The National Map                                |
 
 Additional information about the datasets is provided in the Data section of the dashboard and the Project Development Report.
 
 ## Technology Used
 
-| Technology | Purpose |
-| --- | --- |
-| HTML | Dashboard structure |
-| CSS | Styling and responsive layout |
-| JavaScript | Filters, data loading, and user interactions |
-| Leaflet 1.9.4 | Interactive web map |
-| Leaflet.markercluster 1.5.3 | Marker clustering |
-| GeoJSON | Spatial data storage and integration |
-| ArcGIS Pro | Spatial data preparation and export |
-| PostgreSQL / PostGIS | Spatial processing and proximity calculations |
-| pgAdmin | Database management |
-| Git and GitHub | Version control and team collaboration |
-| Visual Studio Code | Development and local testing |
+| Technology                  | Purpose                                       |
+| --------------------------- | --------------------------------------------- |
+| HTML                        | Dashboard structure                           |
+| CSS                         | Styling and responsive layout                 |
+| JavaScript                  | Filters, data loading, and user interactions  |
+| Leaflet 1.9.4               | Interactive web map                           |
+| Leaflet.markercluster 1.5.3 | Marker clustering                             |
+| GeoJSON                     | Spatial data storage and integration          |
+| ArcGIS Pro                  | Spatial data preparation and export           |
+| PostgreSQL / PostGIS        | Spatial processing and proximity calculations |
+| pgAdmin                     | Database management                           |
+| Git and GitHub              | Version control and team collaboration        |
+| Visual Studio Code          | Development and local testing                 |
 
 ## Project Architecture
 
@@ -228,4 +209,3 @@ Nearby amenity counts are calculated during data preparation using PostGIS. They
 - **User Guide:** Step-by-step instructions for using the dashboard.
 - **Project Development Report:** Detailed information about data preparation, system architecture, implementation, and testing.
 - **Technical Memo:** Technical decisions, alternative approaches, and their rationale.
-
